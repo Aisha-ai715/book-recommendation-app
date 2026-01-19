@@ -36,7 +36,7 @@ export default function App() {
     if (!genre || !mood || !level) return;
 
     try {
-      const GEMINI_API_KEY = 'AIzaSyAaitFnIuiRbEjr7EcmMq9Ieg5LQJzAs2I';
+      const GEMINI_API_KEY = import.meta.env.VITE_GEMINI_KEY;
       const response = await fetch(
         "https://generativelanguage.googleapis.com/v1/models/gemini-1.5-flash:generateContent?key=" +
         GEMINI_API_KEY,
