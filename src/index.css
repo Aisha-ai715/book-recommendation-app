@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+button {
+  border: 1px solid grey;
+  background-color: antiquewhite;
+  padding: .625rem 1.25rem;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+#level, #genre, #mood {
+   width: 31.25rem;
+   height: 2.5rem;
+   margin-bottom: 4px;
+   color: darkslategray;
+   font-weight: 800;
+}
